@@ -1,0 +1,5 @@
+action: archive
+reason: >
+  The project has been archived upstream (https://github.com/newton-physics/newton-actuators).
+feedstocks:
+  - newton-actuators
