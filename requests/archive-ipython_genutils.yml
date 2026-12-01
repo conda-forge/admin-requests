@@ -1,0 +1,7 @@
+action: archive
+reason: >
+  ipython_genutils is unmaintained upstream (last release 0.2.0 in 2017) and
+  is a pure Python noarch package, so the feedstock will not receive any
+  further changes. Existing packages remain available on conda-forge.
+feedstocks:
+  - ipython_genutils
