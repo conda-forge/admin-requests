@@ -1,4 +1,0 @@
-action: namespace
-feedstocks:
-  - polars-cli
-revoke: false
