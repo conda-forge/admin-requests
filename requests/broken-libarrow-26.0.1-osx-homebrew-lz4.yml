@@ -1,0 +1,8 @@
+action: broken
+packages:
+- osx-arm64/libarrow-26.0.1-hf0c9fbd_2_cpu.conda
+- osx-arm64/libarrow-26.0.1-hf0c9fbd_3_cpu.conda
+- osx-arm64/libarrow-26.0.1-he714e22_4_cpu.conda
+- osx-64/libarrow-26.0.1-haba50c4_2_cpu.conda
+- osx-64/libarrow-26.0.1-haba50c4_3_cpu.conda
+- osx-64/libarrow-26.0.1-he0ca8af_4_cpu.conda
