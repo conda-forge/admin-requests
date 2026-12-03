@@ -1,7 +1,8 @@
 action: add_feedstock_output
 feedstock_to_output_mapping:
-  - dinrail: "dinrail-python"
-  - dinrail: "libdinrail-camera"
-  - dinrail: "dinrail-camera"
-  - dinrail: "dinrail-camera-devices"
-  - dinrail: "dinrail-camera-yarp-devices"
+  dinrail:
+    - dinrail-python
+    - libdinrail-camera
+    - dinrail-camera
+    - dinrail-camera-devices
+    - dinrail-camera-yarp-devices
