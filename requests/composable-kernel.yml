@@ -1,0 +1,4 @@
+  action: depot
+  feedstocks:
+    - composable-kernel
+  revoke: false
