@@ -1,0 +1,6 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  polars:
+    - polars-runtime-32-dbg
+    - polars-runtime-64-dbg
+    - polars-runtime-compat-dbg
