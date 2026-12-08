@@ -1,0 +1,5 @@
+action: archive
+reason: >
+  Superseded by scibmad on the scibmad-forge channel and pyscibmad on PyPI.
+feedstocks:
+  - scibmad
