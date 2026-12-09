@@ -2,4 +2,4 @@ action: archive
 reason: >
   The project has been archived upstream.
 feedstocks:
-  - cf-autotick-bot-test-package
+  - rvlib
