@@ -1,4 +1,0 @@
-  action: depot
-  feedstocks:
-    - hipblaslt
-  revoke: false
