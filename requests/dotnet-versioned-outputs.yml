@@ -1,0 +1,13 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  dotnet:
+    # Unversioned host package: the dotnet muxer and the environment
+    # activation scripts, split out of dotnet-runtime so that several
+    # major versions can share one $PREFIX/lib/dotnet.
+    - dotnet-host
+    # Major-versioned outputs (dotnet-runtime-10, dotnet-runtime-11, ...).
+    # .NET ships a new major every November; two digits covers 10 through 99.
+    - "dotnet-runtime-[0-9][0-9]"
+    - "dotnet-aspnetcore-[0-9][0-9]"
+    - "dotnet-sdk-[0-9][0-9]"
+    - "dotnet-desktop-[0-9][0-9]"
