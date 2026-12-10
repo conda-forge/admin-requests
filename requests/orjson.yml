@@ -1,0 +1,7 @@
+action: broken
+packages:
+- linux-64/orjson-3.11.4-py314h2925d53_1.conda
+- linux-aarch64/orjson-3.11.4-py314h6cd41d2_1.conda
+- linux-ppc64le/orjson-3.11.4-py314hc773220_1.conda
+- osx-64/orjson-3.11.4-py314hb58a449_1.conda
+- osx-arm64/orjson-3.11.4-py314h3e57df4_1.conda
