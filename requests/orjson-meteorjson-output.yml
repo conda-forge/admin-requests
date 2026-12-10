@@ -1,7 +1,0 @@
-action: add_feedstock_output
-feedstock_to_output_mapping:
-  # orjson-feedstock now builds meteorjson (Trail of Bits' security fork of
-  # orjson) and ships orjson as an alias of it.
-  # https://github.com/conda-forge/orjson-feedstock/pull/158
-  orjson:
-    - meteorjson
