@@ -1,0 +1,5 @@
+# https://github.com/conda-forge/mongodb-feedstock/issues/121
+action: broken
+packages:
+- osx-64/mongodb-8.0.23-h712aeec_0.conda
+- osx-64/mongodb-8.3.7-h712aeec_0.conda
