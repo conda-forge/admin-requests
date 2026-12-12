@@ -1,0 +1,11 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  ghc:
+    - ghc_linux-64
+    - ghc_linux-aarch64
+    - ghc_linux-ppc64le
+    - ghc_linux-riscv64
+    - ghc_osx-64
+    - ghc_osx-arm64
+    - ghc_win-64
+    - ghc_win-arm64
