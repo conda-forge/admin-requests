@@ -1,0 +1,8 @@
+action: broken
+packages:
+- noarch/pip-26.2.2-pyh8b19718_0.conda
+- noarch/pip-26.2.2-pyh145f28c_0.conda
+- noarch/pip-26.2.2-pyh145f28c_1.conda
+- noarch/pip-26.2.2-pyh8b19718_1.conda
+- noarch/pip-26.2.2-pyh8b19718_2.conda
+- noarch/pip-26.2.2-pyh145f28c_2.conda
