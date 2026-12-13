@@ -3,3 +3,4 @@ feedstock_to_output_mapping:
   digitalearth:
     - digitalearth-interactive
     - digitalearth-web
+    - digitalearth-all
