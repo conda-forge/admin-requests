@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import json
 import os.path
+import re
 import shutil
 import subprocess
 import sys
@@ -44,6 +45,9 @@ import requests
 DEBUG = False
 
 REPO_SKIP_LIST = ["core", "bot", "staged-recipes", "arm-arch", "systems", "ctx"]
+# Names reserved for multi-feedstock maintenance teams. Their placeholder feedstocks
+# are created with the `create_team_feedstock` admin request, never from staged-recipes.
+RESERVED_NAME_RE = re.compile(r"^.+-packagers$")
 
 recipe_directory_name = "recipes"
 
@@ -300,6 +304,12 @@ if __name__ == "__main__":
         feedstock_dirs = []
         for recipe_dir, name in list_recipes():
             if name.lower() in REPO_SKIP_LIST:
+                continue
+            if RESERVED_NAME_RE.match(name.lower()):
+                print(
+                    f"Skipping {name}: names ending in '-packagers' are reserved for "
+                    "maintenance teams (see the `create_team_feedstock` admin request)."
+                )
                 continue
             if name.lower() == "ctx":
                 sys.exit(1)
