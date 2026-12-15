@@ -123,3 +123,20 @@ package output, please use the full name of the package output. We support the
 glob syntax of the Python `fnmatch` module. Make a PR putting your `.yml`
 request file in the `requests` directory and the `conda-forge/core` team will
 review it.
+
+
+## Create a maintenance team
+
+Maintenance teams (`conda-forge/<scope>-packagers`) co-maintain several feedstocks, which
+list them in `extra.recipe-maintainers`. Each one is backed by a placeholder
+`<scope>-packagers-feedstock` that never builds anything: its `extra.recipe-maintainers`
+are the members of the team, so joining and leaving works as in any other feedstock.
+
+To create one, discuss it first in an issue (e.g. in `conda-forge/conda-forge.github.io`),
+then send a Pull Request adding a new `.yml` file in `requests` folder with the team name,
+a description, the initial members and a link to the discussion.
+See `examples/example-create-team-feedstock.yml` for an example.
+
+Names ending in `-packagers` are reserved for these teams: staged-recipes will not create
+feedstocks for them. See the [documentation](https://conda-forge.org/docs/maintainer/maintenance_teams/)
+for more details.
