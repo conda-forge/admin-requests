@@ -128,6 +128,7 @@ def _recipe(team, description, maintainers):
           homepage: https://github.com/conda-forge/{team}-feedstock
           summary: "{description}"
           license: BSD-3-Clause
+          license_file: ../LICENSE
 
         extra:
           recipe-maintainers:
