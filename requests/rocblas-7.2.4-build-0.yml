@@ -1,0 +1,5 @@
+# rocblas 7.2.4 build 0 was built for gfx1151 only (staged-recipes workaround).
+action: broken
+packages:
+- linux-64/librocblas-7.2.4-h9311cad_0.conda
+- linux-64/librocblas-devel-7.2.4-h7252fc1_0.conda
