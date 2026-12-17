@@ -1,0 +1,6 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  acts:
+    # ACTS ROOT plugin split from acts-core in
+    # https://github.com/conda-forge/acts-feedstock/pull/33
+    - acts-plugin-root
