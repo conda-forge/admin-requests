@@ -1,0 +1,6 @@
+ # hipblaslt 7.2.4 build 0 was built for gfx1151 only (staged-recipes workaround).
+ # Fixed in build 1: https://github.com/conda-forge/hipblaslt-feedstock/pull/2
+ action: broken
+ packages:
+ - linux-64/libhipblaslt-7.2.4-h9311cad_0.conda
+ - linux-64/libhipblaslt-devel-7.2.4-h68cb31b_0.conda
