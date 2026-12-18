@@ -1,7 +1,0 @@
-action: archive
-reason: >
-  python-levenshtein has been renamed to levenshtein. Version 0.28.0 is the
-  last compatibility build. Future releases will be only packaged as
-  levenshtein.
-feedstocks:
-  - python-levenshtein
