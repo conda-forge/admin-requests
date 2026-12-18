@@ -8,6 +8,7 @@ from . import (
     cfep3_copy,
     feedstock_outputs,
     mark_broken,
+    team_feedstock,
     token_reset,
 )
 
@@ -37,6 +38,7 @@ def register_actions():
     register_action("depot", access_control)
     register_action("cfep3_copy", cfep3_copy)
     register_action("add_feedstock_output", feedstock_outputs)
+    register_action("create_team_feedstock", team_feedstock)
     for pkg in pkgutil.iter_modules():
         if pkg.name.startswith("conda_forge_admin_requests_"):
             spec = importlib.util.find_spec(pkg.name)
