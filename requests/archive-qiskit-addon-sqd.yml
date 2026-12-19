@@ -1,7 +1,0 @@
-action: archive
-reason: >
-  qiskit-addon-sqd has been renamed to qiskit-sqd. Version 0.15.0 is the
-  last release under the old name. Future releases will be packaged as
-  qiskit-sqd.
-feedstocks:
-  - qiskit-addon-sqd
