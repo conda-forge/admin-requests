@@ -1,0 +1,10 @@
+action: archive
+reason: >
+  The upstream repositories have been archived and the packages are no
+  longer maintained.
+feedstocks:
+  - aghast
+  - awkward0
+  - caniusepython3
+  - uproot-methods
+  - uproot3
