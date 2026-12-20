@@ -1,6 +1,0 @@
-action: archive
-reason: >
-  Upstream renamed the package to locust, which is packaged in
-  conda-forge/locust-feedstock. locustio has not been updated since 1.5.3.
-feedstocks:
-  - locustio
