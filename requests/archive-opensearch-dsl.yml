@@ -1,7 +1,0 @@
-action: archive
-reason: >
-  opensearch-dsl is deprecated upstream after 2.1.0 and its functionality
-  is now part of opensearch-py, which is packaged in
-  conda-forge/opensearch-py-feedstock.
-feedstocks:
-  - opensearch-dsl
