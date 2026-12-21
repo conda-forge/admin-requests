@@ -1,0 +1,7 @@
+action: archive
+reason: >
+  The fts package was removed on 2022-05-09 from the upstream CRAN
+  repository, see https://cran.r-project.org/web/packages/fts/index.html
+  No package depends on it.
+feedstocks:
+  - r-fts
