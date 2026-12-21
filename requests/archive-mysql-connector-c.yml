@@ -1,0 +1,7 @@
+action: archive
+reason: >
+  MySQL Connector/C 6.1 was discontinued upstream, and libmysqlclient now
+  comes from conda-forge/mysql-feedstock (mysql-devel and mysql-libs). The
+  last dependent, r-rmysql, has moved to mysql-devel.
+feedstocks:
+  - mysql-connector-c
