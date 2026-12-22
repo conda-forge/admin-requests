@@ -1,0 +1,5 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  acts:
+    # ACTS plugins split from acts-core to be added in coming PRs.
+    - acts-plugin-*
