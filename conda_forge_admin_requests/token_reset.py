@@ -28,7 +28,7 @@ def get_feedstock_token_repo():
 
     if "GITHUB_TOKEN" not in os.environ:
         raise RuntimeError(
-            "Cannot delete feedstock token since " "we do not have a github token!"
+            "Cannot delete feedstock token since we do not have a github token!"
         )
 
     if FEEDSTOCK_TOKENS_REPO is None:
@@ -58,8 +58,7 @@ def reset_feedstock_token(
     unique_token_per_provider=False,
     existing_tokens_time_to_expiration=None,
 ):
-    # always skip travis
-    skips = (skips or []) + ["travis"]
+    skips = skips or []
 
     owner_info = ["--organization", "conda-forge"]
     token_repo = (
@@ -104,18 +103,8 @@ def reset_feedstock_token(
                 "conda",
                 "smithy",
                 "register-feedstock-token",
-                "--without-circle",
-                "--without-drone",
             ]
-            + [
-                f"--without-{s.replace('_', '-')}"
-                for s in skips
-                if s
-                not in [
-                    "circle",
-                    "drone",
-                ]
-            ]
+            + [f"--without-{s.replace('_', '-')}" for s in skips]
             + [
                 "--feedstock_directory",
                 feedstock_dir,
@@ -124,33 +113,6 @@ def reset_feedstock_token(
             + ["--token_repo", token_repo]
             + uniq_args
             + expire_args
-        )
-
-        subprocess.check_call(
-            [
-                "conda",
-                "smithy",
-                "rotate-binstar-token",
-                "--without-appveyor",
-                "--without-azure",
-                "--without-circle",
-                "--without-drone",
-                "--without-github-actions",
-            ]
-            + [
-                f"--without-{s.replace('_', '-')}"
-                for s in skips
-                if s
-                not in [
-                    "circle",
-                    "drone",
-                    "appveyor",
-                    "azure",
-                    "github_actions",
-                ]
-            ]
-            + ["--token_name", "STAGING_BINSTAR_TOKEN"],
-            cwd=feedstock_dir,
         )
 
 

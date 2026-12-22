@@ -1,0 +1,6 @@
+action: archive
+feedstocks:
+- carterbox-torch-radon
+reason: 'The project has been archived upstream.
+
+  '
