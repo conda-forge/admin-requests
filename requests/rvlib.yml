@@ -1,5 +1,6 @@
 action: archive
-reason: >
-  The project has been archived upstream.
 feedstocks:
-  - rvlib
+- rvlib
+reason: 'The project has been archived upstream.
+
+  '
