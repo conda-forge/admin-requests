@@ -1,0 +1,22 @@
+action: broken
+packages:
+# The Pythia8 shower fails on macOS with "Library not loaded:
+# @rpath/libpythia8.dylib". MG5aMC copies the MG5aMC_PY8_interface that builds
+# 3 to 5 compiled inside the mg5amcnlo package to the run directory, so its
+# relative rpath no longer reaches $PREFIX/lib, and SIP strips DYLD_* variables.
+# Builds 6 and later use the separate mg5amcnlo-pythia8-interface package, see
+# https://github.com/conda-forge/mg5amcnlo-feedstock/issues/7
+- osx-64/mg5amcnlo-3.5.7-py39h8a66f15_3.conda
+- osx-64/mg5amcnlo-3.5.7-py310h74ebe94_3.conda
+- osx-64/mg5amcnlo-3.5.7-py311hd850d6c_3.conda
+- osx-64/mg5amcnlo-3.5.7-py310h9f699e5_4.conda
+- osx-64/mg5amcnlo-3.5.7-py311hd94c29a_4.conda
+- osx-64/mg5amcnlo-3.5.7-py310h9f699e5_5.conda
+- osx-64/mg5amcnlo-3.5.7-py311hd94c29a_5.conda
+- osx-arm64/mg5amcnlo-3.5.7-py39h9e21071_3.conda
+- osx-arm64/mg5amcnlo-3.5.7-py310h5a00635_3.conda
+- osx-arm64/mg5amcnlo-3.5.7-py311ha617b18_3.conda
+- osx-arm64/mg5amcnlo-3.5.7-py310hd91c9ad_4.conda
+- osx-arm64/mg5amcnlo-3.5.7-py311hc8fe60a_4.conda
+- osx-arm64/mg5amcnlo-3.5.7-py310hd91c9ad_5.conda
+- osx-arm64/mg5amcnlo-3.5.7-py311hc8fe60a_5.conda
