@@ -1,6 +1,7 @@
 action: archive
-# The reason will be used to create the archival issue on the feedstock.
-reason: >
-  SciBmad is distributed through the bmad-sim channel; the conda-forge package is no longer maintained.
 feedstocks:
-  - scibmad
+- scibmad
+reason: 'SciBmad is distributed through the bmad-sim channel; the conda-forge package
+  is no longer maintained.
+
+  '
