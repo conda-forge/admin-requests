@@ -1,0 +1,7 @@
+action: archive
+reason: >
+  This feedstock provided flit_install for Python 2 and will not receive any
+  further changes, see
+  https://github.com/conda-forge/flit_install_py2-feedstock/issues/13
+feedstocks:
+  - flit_install_py2
