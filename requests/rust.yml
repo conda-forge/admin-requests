@@ -1,0 +1,5 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  rust:
+    - rust-std-aarch64-unknown-linux-musl
+    - rust-std-x86_64-unknown-linux-musl
