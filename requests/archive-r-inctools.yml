@@ -1,8 +1,0 @@
-action: archive
-feedstocks:
-- r-inctools
-reason: 'The upstream R package inctools is no longer maintained and has been superseded
-  by a replacement that is not distributed via CRAN or conda-forge. Existing builds
-  should remain available; no further updates or rebuilds are planned.
-
-  '
