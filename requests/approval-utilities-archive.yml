@@ -1,6 +1,0 @@
-action: archive
-feedstocks:
-- approval-utilities
-reason: 'The package has been moved to an output in `approvaltests-feedstock`.
-
-  '
