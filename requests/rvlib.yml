@@ -1,6 +1,0 @@
-action: archive
-feedstocks:
-- rvlib
-reason: 'The project has been archived upstream.
-
-  '
