@@ -1,7 +1,0 @@
-action: archive
-feedstocks:
-- scibmad
-reason: 'SciBmad is distributed through the bmad-sim channel; the conda-forge package
-  is no longer maintained.
-
-  '
