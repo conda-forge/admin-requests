@@ -1,0 +1,10 @@
+action: create_team_feedstock
+# The GitHub team name, sans the `-packagers` suffix. It will be added by the automation.
+team: some-app-plugins
+# The initial members (GitHub usernames). If the team already exists in GitHub,
+# list ALL its current members: the first sync removes anyone not listed here.
+maintainers:
+  - username1
+  - usernameA
+# The issue or PR where the team was discussed and agreed on.
+discussion: https://github.com/conda-forge/conda-forge.github.io/issues/2940
