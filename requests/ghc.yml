@@ -9,3 +9,4 @@ feedstock_to_output_mapping:
     - ghc_osx-arm64
     - ghc_win-64
     - ghc_win-arm64
+    - ghc-libs
