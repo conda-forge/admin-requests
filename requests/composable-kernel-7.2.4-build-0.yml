@@ -1,0 +1,13 @@
+# composable-kernel 7.2.4 build 0 was built for gfx10-3-generic only (staged-recipes workaround)
+# and expanded across 4 unnecessary py3xx variants.
+# Fixed in build 1: https://github.com/conda-forge/composable-kernel-feedstock/pull/2
+action: broken
+packages:
+- linux-64/libcomposable-kernel-7.2.4-py311hb913bc9_0.conda
+- linux-64/libcomposable-kernel-7.2.4-py312h17e93bd_0.conda
+- linux-64/libcomposable-kernel-7.2.4-py313hb6a97ed_0.conda
+- linux-64/libcomposable-kernel-7.2.4-py314hbb502ca_0.conda
+- linux-64/libcomposable-kernel-devel-7.2.4-py311h1ca7e77_0.conda
+- linux-64/libcomposable-kernel-devel-7.2.4-py312he8252dc_0.conda
+- linux-64/libcomposable-kernel-devel-7.2.4-py313h6352e65_0.conda
+- linux-64/libcomposable-kernel-devel-7.2.4-py314h6e0b64c_0.conda
