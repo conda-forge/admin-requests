@@ -1,0 +1,6 @@
+action: add_feedstock_output
+feedstock_to_output_mapping:
+  emela:
+    # Pre-computed eMELA PDF grids added as a separate output in
+    # https://github.com/conda-forge/emela-feedstock/pull/12
+    - emela-grids
