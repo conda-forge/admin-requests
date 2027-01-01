@@ -1,0 +1,52 @@
+action: broken
+packages:
+# Builds 0 to 3 don't compile MG5aMC's generated Fortran with -std=legacy, so
+# with the current libgfortran the code crashes at run time with "Missing comma
+# between descriptors" and no events are generated, not even at leading order.
+# The files of build 3 for macOS are in mg5amcnlo-macos-builds-3-to-5-broken.yml
+# See https://github.com/conda-forge/mg5amcnlo-feedstock/issues/11
+- linux-64/mg5amcnlo-3.5.7-py39hf96b64b_0.conda
+- linux-64/mg5amcnlo-3.5.7-py310h5cdb121_0.conda
+- linux-64/mg5amcnlo-3.5.7-py311hd817590_0.conda
+- linux-64/mg5amcnlo-3.5.7-py39hf96b64b_1.conda
+- linux-64/mg5amcnlo-3.5.7-py310h5cdb121_1.conda
+- linux-64/mg5amcnlo-3.5.7-py311hd817590_1.conda
+- linux-64/mg5amcnlo-3.5.7-py39hf96b64b_2.conda
+- linux-64/mg5amcnlo-3.5.7-py310h5cdb121_2.conda
+- linux-64/mg5amcnlo-3.5.7-py311hd817590_2.conda
+- linux-64/mg5amcnlo-3.5.7-py39h53cb692_3.conda
+- linux-64/mg5amcnlo-3.5.7-py310hf19dfa0_3.conda
+- linux-64/mg5amcnlo-3.5.7-py311h53c7a57_3.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py39h7068622_1.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py310hd40c653_1.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py311hfbf95dc_1.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py39h7068622_2.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py310hd40c653_2.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py311hfbf95dc_2.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py39h54f040a_3.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py310h85a22a0_3.conda
+- linux-aarch64/mg5amcnlo-3.5.7-py311h732b29e_3.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py39h5cff1d2_1.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py310h21a5966_1.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py311hcdcc600_1.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py39h5cff1d2_2.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py310h21a5966_2.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py311hcdcc600_2.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py39h0c1e6e3_3.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py310h08704d2_3.conda
+- linux-ppc64le/mg5amcnlo-3.5.7-py311h32a3eca_3.conda
+- osx-64/mg5amcnlo-3.5.7-py39h9a85adf_0.conda
+- osx-64/mg5amcnlo-3.5.7-py310h7a8fb74_0.conda
+- osx-64/mg5amcnlo-3.5.7-py311hfd87d40_0.conda
+- osx-64/mg5amcnlo-3.5.7-py39h9a85adf_1.conda
+- osx-64/mg5amcnlo-3.5.7-py310h7a8fb74_1.conda
+- osx-64/mg5amcnlo-3.5.7-py311hfd87d40_1.conda
+- osx-64/mg5amcnlo-3.5.7-py39h9a85adf_2.conda
+- osx-64/mg5amcnlo-3.5.7-py310h7a8fb74_2.conda
+- osx-64/mg5amcnlo-3.5.7-py311hfd87d40_2.conda
+- osx-arm64/mg5amcnlo-3.5.7-py39h63c5410_1.conda
+- osx-arm64/mg5amcnlo-3.5.7-py310h943c563_1.conda
+- osx-arm64/mg5amcnlo-3.5.7-py311h808f9b4_1.conda
+- osx-arm64/mg5amcnlo-3.5.7-py39h63c5410_2.conda
+- osx-arm64/mg5amcnlo-3.5.7-py310h943c563_2.conda
+- osx-arm64/mg5amcnlo-3.5.7-py311h808f9b4_2.conda
